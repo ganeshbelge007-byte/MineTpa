@@ -1,0 +1,22 @@
+name: MineTpa
+version: 1.0.0
+main: com.minetpa.MineTpa
+api-version: '26.3'
+author: MineTpa
+description: Premium menu-based player teleport requests
+commands:
+  tpa:
+    description: Open the MineTpa request menu
+    usage: /tpa [player]
+  tpaccept:
+    description: Accept a teleport request
+    usage: /tpaccept
+  tpdeny:
+    description: Deny a teleport request
+    usage: /tpdeny
+  tpacancel:
+    description: Cancel your outgoing request
+    usage: /tpacancel
+permissions:
+  minetpa.use:
+    default: true

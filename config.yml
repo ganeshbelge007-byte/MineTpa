@@ -1,0 +1,17 @@
+# MineTpa settings
+request-expiry-seconds: 60
+cooldown-seconds: 5
+# Menu title and messages support legacy color codes (&)
+menu-title: "&8✦ &b&lMINE TPA &8✦"
+messages:
+  sent: "&aTeleport request sent to &f%player%&a."
+  received: "&b%player% &fwants to teleport to you. Open &b/tpa &fto respond."
+  accepted: "&aRequest accepted. Teleporting shortly..."
+  denied: "&cTeleport request denied."
+  expired: "&cThat request has expired."
+  no-request: "&cYou have no pending teleport request."
+  cancelled: "&eYour outgoing request was cancelled."
+  cooldown: "&cPlease wait %seconds%s before sending another request."
+  self: "&cYou cannot send a request to yourself."
+  offline: "&cThat player is not online."
+  usage: "&eUsage: /tpa [player]"
